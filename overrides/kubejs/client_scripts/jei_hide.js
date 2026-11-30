@@ -9,7 +9,7 @@ JEIEvents.hideItems(event => {
 
     //Hide filled Soul Vials and Broken Spawners
     event.hide("enderio:filled_soul_vial")
-    event.hide(Ingredient.custom("enderio:broken_spawner", stack => !stack.nbt.isEmpty()))
+    event.hide("enderio:broken_spawner")
 
 
     //Hide EIO Glass by regex

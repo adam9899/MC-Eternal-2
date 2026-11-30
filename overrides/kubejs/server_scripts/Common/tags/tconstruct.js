@@ -16,4 +16,27 @@ ServerEvents.tags("item", event => {
     ])
 
     event.add("tconstruct:casts/empty/table", "#mce2:gold_bars")
+
+
+    event.add("mce2:iron_bars", [
+        "minecraft:iron_bars",
+        "#chipped:iron_bars",
+        "immersive_weathering:exposed_iron_bars",
+        "immersive_weathering:weathered_iron_bars",
+        "immersive_weathering:rusted_iron_bars"
+    ])
+
+    event.add("mce2:iron_doors", [
+        "minecraft:iron_door",
+        "immersive_weathering:exposed_iron_door",
+        "immersive_weathering:weathered_iron_door",
+        "immersive_weathering:rusted_iron_door"
+    ])
+
+    event.add("mce2:iron_trapdoors", [
+        "minecraft:iron_trapdoor",
+        "immersive_weathering:exposed_iron_trapdoor",
+        "immersive_weathering:weathered_iron_trapdoor",
+        "immersive_weathering:rusted_iron_trapdoor"
+    ])
 })
