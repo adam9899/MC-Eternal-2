@@ -1,0 +1,22 @@
+{
+    "item.majruszsdifficulty.enderium_shard": "Осколок кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_ingot": "Слиток кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_sword": "Меч из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_shovel": "Лопата из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_pickaxe": "Кирка из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_axe": "Топор из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_hoe": "Мотыга из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_hoe.effect": "Увеличивает область вспахивания",
+    "item.majruszsdifficulty.enderium_helmet": "Шлем из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_chestplate": "Нагрудник из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_leggings": "Поножи из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_boots": "Ботинки из кристаллизованного эндера",
+    "item.majruszsdifficulty.enderium_shard_locator": "Локатор осколков кристаллизованного эндера",
+    "block.majruszsdifficulty.enderium_block": "Блок кристаллизованного эндера",
+    "block.majruszsdifficulty.enderium_shard_ore": "Руда осколков кристаллизованного эндера",
+    "majruszsdifficulty.smithing.enderium.upgrade": "Улучшение из кристаллизованного эндера",
+    "majruszsdifficulty.smithing.enderium.ingredients": "Слиток кристаллизованного эндера",
+    "majruszsdifficulty.smithing.enderium.additions_slot": "Добавьте слиток кристаллизованного эндера",
+    "advancements.progressive_difficulty.enderium_shard.description": "Получи осколок кристаллизованного эндера",
+    "advancements.progressive_difficulty.enderium_ingot.description": "Получи слиток кристаллизованного эндера"
+}

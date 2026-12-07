@@ -1,0 +1,9 @@
+{
+  "modifier.tconstruct.writable": "Кристаллический",
+  "modifier.tconstruct.writable.flavor": "Запретный плод?",
+  "modifier.tconstruct.writable.description": "Так наполнен пустотной энергией, что освобождает место для ещё одного улучшения!\n(переосмысление модификатора «Записываемый»",
+  "modifier.tconstruct.recapitated": "Кованый",
+  "modifier.tconstruct.recapitated.flavor": "Вернуть голову на место!",
+  "modifier.tconstruct.recapitated.description": "Укрепляет инструмент настолько, что он выдерживает нагрузку ещё одного улучшения!\n(переосмысление модификатора «Обезглавленный»)",
+  "advancements.tconstruct.tools.upgrade_slots.description": "Дай инструменту ещё 6 слотов улучшений с помощью модификаторов «Кристаллический», «Кованый», «Гармоничный», «Возрождающий» и «Позолоченный»"
+}

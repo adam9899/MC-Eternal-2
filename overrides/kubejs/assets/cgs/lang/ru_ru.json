@@ -1,0 +1,13 @@
+{
+  "item.cgs.revolver": "Латунный револьвер",
+  "item.cgs.round_revolver_piercing": "Бронебойный патрон револьвера",
+  "item.cgs.round_gatling_piercing": "Бронебойный патрон гатлинга",
+  "item.cgs.round_shotgun_incindary": "Зажигательный заряд для дробовика",
+  "item.cgs.press_form_7mm": "Пресс-форма патрона дробовика 7 мм",
+  "item.cgs.press_form_10mm": "Пресс-форма патрона дробовика 10 мм",
+  "item.cgs.shell_7mm": "Патрон дробовика 7 мм",
+  "item.cgs.shell_10mm": "Патрон дробовика 10 мм",
+  "item.cgs.round_7mm": "Заряд 7 мм",
+  "item.cgs.round_10mm": "Патрон 10 мм",
+  "item.cgs.steam_engine": "Гатлинг: паровой двигатель"
+}

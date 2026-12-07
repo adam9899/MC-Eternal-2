@@ -1,0 +1,12 @@
+{
+    "ftbquests.gui.save_as_file": "Сохранить как файл",
+    "ftbquests.gui.saved_as_file": "Сохранено как %s",
+    "ftbquests.reward_table.enable_loot_crate": "Ящик лута",
+    "ftbquests.reward_tables": "Таблицы наград",
+    "ftbquests.rewards": "§6↓ §nНаграды§r §6↓",
+    "ftbquests.task.ftbquests.item.convert_tag": "Преобразовать в предмет-тег",
+    "ftbquests.task.ftbquests.item.match_nbt.tooltip": "По умолчанию: предмет должен находиться в теге предметов 'itemfilters:match_nbt'\nЛожь: никогда не проверять NBT\nИстина: всегда проверять NBT",
+    "ftbquests.task.ftbquests.item.weak_nbt_match.tooltip": "Ложь: требуется точное совпадение NBT\nИстина: совпадение только по полям NBT верхнего уровня,\n   которые есть в предмете-фильтре",
+    "ftbquests.task.max_input": "Максимальный ввод",
+    "ftbquests.tasks": "§a§nЗадачи"
+}
