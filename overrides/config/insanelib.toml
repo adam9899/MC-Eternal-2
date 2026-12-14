@@ -3,7 +3,7 @@
 
 [Base]
 	#If true, game time, day time, and weather will not advance if no players are online. This can break anything that relies on game time. Also Serene Season and Time Control mods ticking are stopped. Game time is stopped with a simple flag in-code, whilst day time and weather are stopped with an integrated data pack.
-	"Prevent time ticking if no players online" = true
+	"Prevent time ticking if no players online" = false
 
 #Various fixes and improvements
 [Fixes]
