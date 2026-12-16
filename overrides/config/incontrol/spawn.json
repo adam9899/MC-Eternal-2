@@ -4,6 +4,12 @@
     "result":"allow",
     "when": "onjoin"
   },
+    {
+    "mob": "specialmobs:firezombie",
+    "dimension": "minecraft:overworld",
+   "result":"deny",
+    "when": "onjoin"
+  },
   {
     "mob":"royalvariations:royal_bomb",
     "result":"allow",
@@ -145,7 +151,7 @@
     "when": "onjoin",
     "result": "allow",
     "customname": "§dEternal Ender Dragon",
-    "healthmultiply": 5.0,
+    "healthmultiply": 10.0,
     "damagemultiply": 14.5,
     "speedmultiply": 1.2,
         "potion": [
@@ -268,6 +274,38 @@
     "armorhelmet": ["iceandfire:dragonsteel_ice_helmet"],
     "helditem": ["iceandfire:dragonsteel_ice_sword", "iceandfire:dragonsteel_ice_axe"],
     "armorboots": ["iceandfire:dragonsteel_ice_boots"]
+  },
+   {
+    "mob":"specialmobs:zombie",
+    "when": "onjoin",
+    "customname": "§4Cultist of The Eternal Legion",
+    "gamestage":"expert",
+     "random": 0.05,
+    "result":"default",
+    "healthmultiply": 4.6,
+    "damagemultiply": 4,
+    "speedmultiply": 1.3,
+    "armorchest": ["irons_spellbooks:cultist_chestplate"],
+    "armorlegs": ["irons_spellbooks:cultist_leggings"],
+    "armorhelmet": ["irons_spellbooks:cultist_helmet"],
+    "helditem": ["irons_spellbooks:magehunter"],
+    "armorboots": ["irons_spellbooks:cultist_boots"]
+  },
+   {
+    "mob":"specialmobs:zombie",
+    "when": "onjoin",
+    "customname": "§8Ancient Shadow Assasin",
+    "gamestage":"expert",
+     "random": 0.05,
+    "result":"default",
+    "healthmultiply": 4.0,
+    "damagemultiply": 4,
+    "speedmultiply": 1.4,
+    "armorchest": ["irons_spellbooks:shadowwalker_chestplate"],
+    "armorlegs": ["irons_spellbooks:shadowwalker_leggings"],
+    "armorhelmet": ["irons_spellbooks:shadowwalker_helmet"],
+    "helditem": ["irons_spellbooks:magehunter", "illager_additions:master_katana"],
+    "armorboots": ["irons_spellbooks:shadowwalker_boots"]
   },
     {
     "mob":"specialmobs:zombie",
@@ -569,15 +607,16 @@
     "mob":"specialmobs:firezombie",
     "when": "onjoin",
     "gamestage":"expert",
+   "customname": "§eFireborn Acolyte",
     "result":"default",
     "healthmultiply": 4,
-    "damagemultiply": 3.5,
+    "damagemultiply": 5.0,
     "speedmultiply": 1.3,
-    "armorchest": ["immersive_armors:wither_chestplate"],
-    "armorlegs": ["immersive_armors:wither_leggings"],
+    "armorchest": ["irons_spellbooks:infernal_sorcerer_chestplate"],
+    "armorlegs": ["irons_spellbooks:netherite_mage_leggings"],
     "armorhelmet": ["lavafishing:promethium_helmet"],
-    "helditem": ["irons_spellbooks:keeper_flamberge"],
-    "armorboots": ["immersive_armors:wither_boots"]
+    "helditem": ["irons_spellbooks:keeper_flamberge", "irons_spellbooks:legionnaire_flamberge", "irons_spellbooks:decrepit_scythe"],
+    "armorboots": ["irons_spellbooks:netherite_mage_boots"]
   },
   {
     "mod": "majruszsdifficulty",
