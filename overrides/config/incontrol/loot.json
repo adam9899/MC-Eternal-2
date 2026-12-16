@@ -34,6 +34,12 @@
     ]
   },
   {
+    "mob": "specialmobs:firezombie",
+    "remove": [
+      "irons_spellbooks:infernal_sorcerer_chestplate"
+    ]
+  },
+   {
     "mob": "specialmobs:plaguezombie",
     "remove": [
       "rats:plague_scythe"
