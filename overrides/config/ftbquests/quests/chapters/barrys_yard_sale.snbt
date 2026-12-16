@@ -2619,22 +2619,22 @@
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "irons_spellbooks:mithril_ingot"
+			icon: "irons_spellbooks:mithril_scrap"
 			id: "16E642957DB29855"
 			rewards: [{
-				id: "7ABA06DC1F3D38B1"
-				item: "irons_spellbooks:mithril_ingot"
+				id: "1B2170E078BF90F6"
+				item: "irons_spellbooks:raw_mithril"
 				type: "item"
 			}]
 			shape: "pentagon"
-			subtitle: "Purchase 1x Mithril Ingot"
+			subtitle: "Purchase 1x Raw Mithril"
 			tasks: [{
 				amount: 250L
 				currency: "eternalcurrencies:coins"
 				id: "60584D9737FD8A0F"
 				type: "eternalcurrencies:currency"
 			}]
-			title: "&eYard Sale:&r Mithril Ingot"
+			title: "&eYard Sale:&r Raw Mithril"
 			x: 22.0d
 			y: 10.0d
 		}
@@ -2649,22 +2649,22 @@
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
-			icon: "minecraft:netherite_ingot"
+			icon: "minecraft:netherite_scrap"
 			id: "4978FCE18A3CFA07"
 			rewards: [{
 				id: "01F26F2C5A2EFD6E"
-				item: "minecraft:netherite_ingot"
+				item: "minecraft:netherite_scrap"
 				type: "item"
 			}]
 			shape: "pentagon"
-			subtitle: "Purchase 1x Netherite Ingot"
+			subtitle: "Purchase 1x Netherite Scrap"
 			tasks: [{
-				amount: 300L
+				amount: 250L
 				currency: "eternalcurrencies:coins"
 				id: "5338076A0F409659"
 				type: "eternalcurrencies:currency"
 			}]
-			title: "&eYard Sale:&r Netherite Ingot"
+			title: "&eYard Sale:&r Netherite Scrap"
 			x: 25.0d
 			y: 10.0d
 		}
@@ -2791,7 +2791,7 @@
 				type: "eternalcurrencies:currency"
 			}]
 			title: "&eRegrets? I've Had a Few"
-			x: -3.0d
+			x: -6.0d
 			y: 9.0d
 		}
 		{
@@ -2857,7 +2857,7 @@
 				}
 			]
 			title: "&eCheck Balance"
-			x: -3.0d
+			x: -6.0d
 			y: 3.0d
 		}
 	]
