@@ -11,15 +11,15 @@
     "item.tinkersjewelry.ring.description": "Anéis são berloques simples que concedem efeitos baseados na gema usada.",
     "item.tinkersjewelry.ring": "Anel",
 
-    "item.tinkersjewelry.gem.description": "As gemas guardam as características",
+    "item.tinkersjewelry.gem.description": "Gemas guardam as características",
     "item.tinkersjewelry.gem": "Gema Lapidada",
 
     "item.tinkersjewelry.plain_ring.description": "Anéis são berloques simples que concedem efeitos baseados na gema usada.",
     "item.tinkersjewelry.plain_ring": "Anel Simples",
 
-    "item.tinkersjewelry.plain_ring_cast": "Molde para Anel Simples",
-    "item.tinkersjewelry.plain_ring_sand_cast": "Molde de Areia para Anel Simples",
-    "item.tinkersjewelry.plain_ring_red_sand_cast": "Molde de Areia Vermelha para Anel Simples",
+    "item.tinkersjewelry.plain_ring_cast": "Molde de Anel Simples",
+    "item.tinkersjewelry.plain_ring_sand_cast": "Molde de Areia de Anel Simples",
+    "item.tinkersjewelry.plain_ring_red_sand_cast": "Molde de Areia Vermelha de Anel Simples",
 
     "item.tinkersjewelry.book": "Artifício para Leigos",
     "item.tinkersjewelry.book.tooltip": "Um guia para ficar fabuloso\npor Ferri",
@@ -37,16 +37,16 @@
 
     "gui.tinkersjewelry.subspace": "Subespaço",
 
-    "modifier.tinkersjewelry.rage_gem.description": "Dá um bônus de velocidade de ataque",
-    "modifier.tinkersjewelry.rage_gem.flavor": "Dá um bônus de velocidade de ataque",
+    "modifier.tinkersjewelry.rage_gem.description": "Concede um bônus de velocidade de ataque",
+    "modifier.tinkersjewelry.rage_gem.flavor": "Concede um bônus de velocidade de ataque",
     "modifier.tinkersjewelry.rage_gem": "Fúria",
 
     "modifier.tinkersjewelry.lifesteal_gem.description": "Cura com base no dano causado",
     "modifier.tinkersjewelry.lifesteal_gem.flavor": "Cura com base no dano causado",
     "modifier.tinkersjewelry.lifesteal_gem": "Roubo de Vida",
 
-    "modifier.tinkersjewelry.fly_gem.description": "Permite voar como no criativo por alguns segundos",
-    "modifier.tinkersjewelry.fly_gem.flavor": "Permite voar como no criativo por alguns segundos",
+    "modifier.tinkersjewelry.fly_gem.description": "Permite voo criativo por alguns segundos",
+    "modifier.tinkersjewelry.fly_gem.flavor": "Permite voo criativo por alguns segundos",
     "modifier.tinkersjewelry.fly_gem": "Voo",
     "description.tinkersjewelry.flight": "%s segundos de voo",
 
@@ -92,34 +92,34 @@
 
     "modifier.tinkersjewelry.cleanse_gem.description": "Remove efeitos negativos",
     "modifier.tinkersjewelry.cleanse_gem.flavor": "Remove efeitos negativos",
-    "modifier.tinkersjewelry.cleanse_gem": "Limpeza",
+    "modifier.tinkersjewelry.cleanse_gem": "Purificação",
 
-    "modifier.tinkersjewelry.health_gem.description": "Dá Vida bônus",
-    "modifier.tinkersjewelry.health_gem.flavor": "Dá Vida bônus",
+    "modifier.tinkersjewelry.health_gem.description": "Concede Vida bônus",
+    "modifier.tinkersjewelry.health_gem.flavor": "Concede Vida bônus",
     "modifier.tinkersjewelry.health_gem": "Vida",
 
-    "modifier.tinkersjewelry.reach_gem.description": "Dá alcance bônus de entidade",
-    "modifier.tinkersjewelry.reach_gem.flavor": "Dá alcance bônus de entidade",
+    "modifier.tinkersjewelry.reach_gem.description": "Concede alcance de entidade bônus",
+    "modifier.tinkersjewelry.reach_gem.flavor": "Concede alcance de entidade bônus",
     "modifier.tinkersjewelry.reach_gem": "Alcance",
 
-    "modifier.tinkersjewelry.trade_gem.description": "Dá preços menores ao negociar com aldeões",
-    "modifier.tinkersjewelry.trade_gem.flavor": "Dá preços menores ao negociar com aldeões",
+    "modifier.tinkersjewelry.trade_gem.description": "Concede preços menores ao negociar com aldeões",
+    "modifier.tinkersjewelry.trade_gem.flavor": "Concede preços menores ao negociar com aldeões",
     "modifier.tinkersjewelry.trade_gem": "Comércio",
 
     "modifier.tinkersjewelry.exp_gem.description": "Aumenta a experiência obtida",
     "modifier.tinkersjewelry.exp_gem.flavor": "Aumenta a experiência obtida",
     "modifier.tinkersjewelry.exp_gem": "Experiência",
 
-    "modifier.tinkersjewelry.resistance_gem.description": "Concede o efeito de Resistência",
-    "modifier.tinkersjewelry.resistance_gem.flavor": "Concede o efeito de Resistência",
+    "modifier.tinkersjewelry.resistance_gem.description": "Concede o efeito Resistência",
+    "modifier.tinkersjewelry.resistance_gem.flavor": "Concede o efeito Resistência",
     "modifier.tinkersjewelry.resistance_gem": "Resistência",
 
-    "modifier.tinkersjewelry.luck_gem.description": "Aumenta a sorte de quem usa",
-    "modifier.tinkersjewelry.luck_gem.flavor": "Aumenta a sorte de quem usa",
+    "modifier.tinkersjewelry.luck_gem.description": "Aumenta a sorte do usuário",
+    "modifier.tinkersjewelry.luck_gem.flavor": "Aumenta a sorte do usuário",
     "modifier.tinkersjewelry.luck_gem": "Sorte",
 
-    "modifier.tinkersjewelry.swim_gem.description": "Aumenta a velocidade de nado de quem usa",
-    "modifier.tinkersjewelry.swim_gem.flavor": "Aumenta a velocidade de nado de quem usa",
+    "modifier.tinkersjewelry.swim_gem.description": "Aumenta a velocidade de nado do usuário",
+    "modifier.tinkersjewelry.swim_gem.flavor": "Aumenta a velocidade de nado do usuário",
     "modifier.tinkersjewelry.swim_gem": "Velocidade de Nado",
 
     "modifier.tinkersjewelry.gravity_gem.description": "Reduz a Gravidade",
@@ -130,78 +130,78 @@
     "modifier.tinkersjewelry.current_health_damage_gem.flavor": "Aplica dano adicional de vida atual",
     "modifier.tinkersjewelry.current_health_damage_gem": "Dano de Vida Atual",
 
-    "modifier.tinkersjewelry.conduit_gem.description": "Concede o efeito de Poder do Canalizador",
-    "modifier.tinkersjewelry.conduit_gem.flavor": "Concede o efeito de Poder do Canalizador",
-    "modifier.tinkersjewelry.conduit_gem": "Poder do Canalizador",
+    "modifier.tinkersjewelry.conduit_gem.description": "Concede o efeito Proteção do Mar",
+    "modifier.tinkersjewelry.conduit_gem.flavor": "Concede o efeito Proteção do Mar",
+    "modifier.tinkersjewelry.conduit_gem": "Proteção do Mar",
 
-    "modifier.tinkersjewelry.draw_speed_gem.description": "Aumenta a velocidade de puxo de quem usa",
-    "modifier.tinkersjewelry.draw_speed_gem.flavor": "Aumenta a velocidade de puxo de quem usa",
-    "modifier.tinkersjewelry.draw_speed_gem": "Velocidade de Puxo",
+    "modifier.tinkersjewelry.draw_speed_gem.description": "Aumenta a velocidade de saque do usuário",
+    "modifier.tinkersjewelry.draw_speed_gem.flavor": "Aumenta a velocidade de saque do usuário",
+    "modifier.tinkersjewelry.draw_speed_gem": "Velocidade de Saque",
 
-    "modifier.tinkersjewelry.mining_speed_gem.description": "Aumenta a velocidade de mineração de quem usa",
-    "modifier.tinkersjewelry.mining_speed_gem.flavor": "Aumenta a velocidade de mineração de quem usa",
+    "modifier.tinkersjewelry.mining_speed_gem.description": "Aumenta a velocidade de mineração do usuário",
+    "modifier.tinkersjewelry.mining_speed_gem.flavor": "Aumenta a velocidade de mineração do usuário",
     "modifier.tinkersjewelry.mining_speed_gem": "Velocidade de Mineração",
 
-    "modifier.tinkersjewelry.enderference_gem.description": "Impede o alvo de se teletransportar por pouco tempo",
-    "modifier.tinkersjewelry.enderference_gem.flavor": "Bem distrativo mesmo",
+    "modifier.tinkersjewelry.enderference_gem.description": "Impede o alvo de se teleportar por um curto tempo",
+    "modifier.tinkersjewelry.enderference_gem.flavor": "Realmente bem distrativo",
     "modifier.tinkersjewelry.enderference_gem": "Enderferência",
 
-    "modifier.tinkersjewelry.enderclearance_gem.description": "Tem chance de teletransportar atacantes para longe",
+    "modifier.tinkersjewelry.enderclearance_gem.description": "Tem chance de teleportar atacantes para longe",
     "modifier.tinkersjewelry.enderclearance_gem.flavor": "Desconto no ender",
-    "modifier.tinkersjewelry.enderclearance_gem": "Enderespurgo",
+    "modifier.tinkersjewelry.enderclearance_gem": "Enderfolga",
 
     "modifier.tinkersjewelry.antiheal_gem.description": "Diminui a eficácia de cura no inimigo",
     "modifier.tinkersjewelry.antiheal_gem.flavor": "Diminui a eficácia de cura no inimigo",
     "modifier.tinkersjewelry.antiheal_gem": "Anti-Cura",
 
-    "modifier.tinkersjewelry.glowing_gem.description": "Marca um inimigo com o efeito de brilho",
-    "modifier.tinkersjewelry.glowing_gem.flavor": "Isso deixa marca",
+    "modifier.tinkersjewelry.glowing_gem.description": "Marca um inimigo com o efeito Brilho",
+    "modifier.tinkersjewelry.glowing_gem.flavor": "Isso deixa uma marca",
     "modifier.tinkersjewelry.glowing_gem": "Marcado",
 
-    "modifier.tinkersjewelry.darkness_gem.description": "Aplica o efeito de escuridão no inimigo",
-    "modifier.tinkersjewelry.darkness_gem.flavor": "Aplica o efeito de escuridão no inimigo",
+    "modifier.tinkersjewelry.darkness_gem.description": "Lança o efeito de escuridão no inimigo",
+    "modifier.tinkersjewelry.darkness_gem.flavor": "Lança o efeito de escuridão no inimigo",
     "modifier.tinkersjewelry.darkness_gem": "Escuridão",
 
-    "modifier.tinkersjewelry.knockback_gem.description": "Concede repulsão no ataque",
-    "modifier.tinkersjewelry.knockback_gem.flavor": "Concede repulsão no ataque",
+    "modifier.tinkersjewelry.knockback_gem.description": "Concede repulsão de ataque",
+    "modifier.tinkersjewelry.knockback_gem.flavor": "Concede repulsão de ataque",
     "modifier.tinkersjewelry.knockback_gem": "Repulsão",
 
     "modifier.tinkersjewelry.wither_gem.description": "Aplica Decomposição ao alvo",
     "modifier.tinkersjewelry.wither_gem.flavor": "Aplica Decomposição ao alvo",
     "modifier.tinkersjewelry.wither_gem": "Decomposição",
 
-    "modifier.tinkersjewelry.precious.description": "Dá um espaço de habilidade",
+    "modifier.tinkersjewelry.precious.description": "Concede um espaço de habilidade",
     "modifier.tinkersjewelry.precious.flavor": "Parece caro",
     "modifier.tinkersjewelry.precious": "Precioso",
 
-    "modifier.tinkersjewelry.polish.description": "Dá um espaço de aprimoramento",
+    "modifier.tinkersjewelry.polish.description": "Concede um espaço de aprimoramento",
     "modifier.tinkersjewelry.polish.flavor": "Brilhante",
     "modifier.tinkersjewelry.polish": "Polido",
 
-    "modifier.tinkersjewelry.undying.requirements": "Requer Vínculo da Alma",
+    "modifier.tinkersjewelry.undying.requirements": "Requer Vínculo de Alma",
     "modifier.tinkersjewelry.undying.description": "Ao sofrer dano letal, sobreviva com 1 ponto de vida",
     "modifier.tinkersjewelry.undying.flavor": "Hoje não!",
     "modifier.tinkersjewelry.undying": "Imortal",
 
     "modifier.tinkersjewelry.subspace.description": "Adiciona 9 espaços ao seu inventário de subespaço",
-    "modifier.tinkersjewelry.subspace.flavor": "Para onde isso vai?",
+    "modifier.tinkersjewelry.subspace.flavor": "Para onde vai?",
     "modifier.tinkersjewelry.subspace": "Subespaço",
 
     "modifier.tinkersjewelry.magnetic.description": "Você atrai itens próximos?!",
     "modifier.tinkersjewelry.magnetic.flavor": "Personalidade Magnética!",
     "modifier.tinkersjewelry.magnetic": "Magnético",
 
-    "modifier.tinkersjewelry.maintained.description": "A joia tem uma amplificação maior",
-    "modifier.tinkersjewelry.maintained.flavor": "Fica brilhante por mais tempo!",
+    "modifier.tinkersjewelry.maintained.description": "A joia tem amplificação maior",
+    "modifier.tinkersjewelry.maintained.flavor": "Fica brilhante, por mais tempo!",
     "modifier.tinkersjewelry.maintained": "Mantido",
 
     "modifier.tinkersjewelry.ductile.description": "A ferramenta dura mais e amplifica mais",
-    "modifier.tinkersjewelry.ductile.flavor": "Remolda bem!",
+    "modifier.tinkersjewelry.ductile.flavor": "Remodela bem!",
     "modifier.tinkersjewelry.ductile": "Dúctil",
 
     "modifier.tinkersjewelry.invariant.amplification": "Amplificação Neutra",
     "modifier.tinkersjewelry.invariant.description": "A joia amplifica em temperaturas neutras",
-    "modifier.tinkersjewelry.invariant.flavor": "Tanto faz",
+    "modifier.tinkersjewelry.invariant.flavor": "Não poderia se importar menos",
     "modifier.tinkersjewelry.invariant": "Invariante",
 
     "modifier.tinkersjewelry.temperate.amplification": "Amplificação Temperada",
@@ -219,15 +219,15 @@
     "tinkersjewelry:silk.desc": "Concede um nível adicional de Toque Suave a qualquer ferramenta",
 
     "tinkersjewelry:trade": "Reputação",
-    "tinkersjewelry:trade.desc": "Aumenta sua reputação com os aldeões",
+    "tinkersjewelry:trade.desc": "Aumenta sua reputação com aldeões",
 
     "tinkersjewelry:subspace": "Subespaço",
     "tinkersjewelry:subspace.desc": "Concede um inventário de subespaço",
 
     "material.tinkersjewelry.redstone": "Redstone",
-    "material.tinkersjewelry.lapis": "Lápis-Lazúli",
+    "material.tinkersjewelry.lapis": "Lápis",
     "material.tinkersjewelry.netherstar": "Estrela do Nether",
-    "material.tinkersjewelry.scute": "Carapaça",
+    "material.tinkersjewelry.scute": "Escama",
     "material.tinkersjewelry.diamond": "Diamante",
     "material.tinkersjewelry.quartz": "Quartzo",
     "material.tinkersjewelry.amethyst": "Ametista",
