@@ -5,5 +5,5 @@
     "gui.xaero_box_controls": "Controles \n \n Clique e arraste para rolar o mapa. \n Gire a roda do mouse para ampliar e reduzir o zoom. \n Clique com o botão direito no mapa para ver atalhos úteis. \n Alguns botões da interface têm atalhos de teclado exibidos na dica deles. \n %1$sClique aqui para editar os atalhos de teclado.",
     "gui.xaero_box_controls_minimap": "\n Controles de pontos: \n §2%s§r para criar um novo ponto. \n §2%s§r para criar um ponto temporário rápido. \n §2%s§r para trocar o conjunto de pontos. \n §2%s§r para alternar a renderização de todos os conjuntos de pontos. \n §2%s§r para abrir o menu completo de pontos. \n Clique com o botão direito num ponto existente para mais controles. \n \n ",
     "gui.xaero_box_waypoints_selected_by_minimap": "Exibindo pontos do mesmo submundo de pontos que você está vendo no jogo e no minimapa. O submundo pode ser trocado no menu completo de pontos.",
-    "gui.xaero_no_world_map_message": "§8§oUma névoa densa e escura consome você.. O Mapa do Mundo e o Minimapa não podem ser usados no Grande Abaixo..."
+    "gui.xaero_no_world_map_message": "§8§oUma névoa densa e escura consome você.. O Mapa do Mundo e o Minimapa não podem ser usados em The Great Below..."
 }
